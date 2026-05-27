@@ -1,0 +1,32 @@
+@import url('./reset.css');
+@import url('./variables.css');
+
+body {
+    font-family:"Plus Jakarta Sans", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--main-text);
+    background-color: var(--main-background-color);
+}
+
+.header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 135px;
+}
+
+.header-menu {
+    font-size: 14px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.header-item {
+    margin-right: 45px
+}

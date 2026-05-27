@@ -1,0 +1,17 @@
+:root {
+    --main-background-color: #FCFCFF;
+    --second-background-color:  #CD7EBA;
+    --gradient-primary: linear-gradient(
+        135deg,
+        #AE67FA 70%,
+        #F49867 30%,
+    );
+    --gradient-secondary: linear-gradient(
+        135deg,
+        #6E5E8D 30%,
+        #B9ACD1 70%,
+    );
+    --stars-color: #FBB040;
+    --main-text: #3E4581;
+    --secondary-text: #222222;
+}
