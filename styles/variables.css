@@ -1,17 +1,10 @@
 :root {
-    --main-background-color: #FCFCFF;
-    --second-background-color:  #CD7EBA;
-    --gradient-primary: linear-gradient(
-        135deg,
-        #AE67FA 70%,
-        #F49867 30%,
-    );
-    --gradient-secondary: linear-gradient(
-        135deg,
-        #6E5E8D 30%,
-        #B9ACD1 70%,
-    );
-    --stars-color: #FBB040;
-    --main-text: #3E4581;
-    --secondary-text: #222222;
+  --main-background-color: #fcfcff;
+  --second-background-color: #cd7eba;
+  --gradient-primary: linear-gradient(135deg, #ae67fa 0%, #f49867 100%);
+  --gradient-secondary: linear-gradient(135deg, #6e5e8d 0%, #b9acd1 100%);
+  --stars-color: #fbb040;
+  --main-text: #3e4581;
+  --secondary-text: #222222;
+  --primary-white: #ffffff;
 }
